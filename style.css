@@ -1,0 +1,114 @@
+:root{
+  --bg: #000;
+  --panel: #0f1720;
+  --text: #e6eef6;
+  --muted: #9aa8b6;
+  --accent: #6ee7b7;
+}
+
+*{box-sizing:border-box;font-family: "Tahoma", "Arial", sans-serif;}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+  padding:16px;
+  max-width:1100px;
+  margin:10px auto;
+}
+
+h1{
+  text-align:center;
+  margin:6px 0 16px;
+  font-size:20px;
+}
+
+.controls{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  align-items:flex-start;
+  margin-bottom:12px;
+}
+
+.controls label{display:block;margin-bottom:6px;font-size:14px;color:var(--muted)}
+
+.inputBlock{
+  background:#071018;
+  padding:10px;
+  border-radius:8px;
+  min-width:260px;
+}
+
+.inputBlock input[type="number"], .lineInput input[type="text"], .controls select{
+  display:inline-block;
+  margin:6px 6px 6px 0;
+  padding:6px 8px;
+  border-radius:6px;
+  border:1px solid #123;
+  background:#071018;
+  color:var(--text);
+  min-width:80px;
+}
+
+.lineInput{
+  background:#071018;
+  padding:10px;
+  border-radius:8px;
+  min-width:320px;
+}
+
+.small {font-size:12px;color:var(--muted)}
+
+.buttons{display:flex;flex-direction:row;gap:8px;align-items:center;margin-top:8px}
+button{
+  background:linear-gradient(180deg,#0ea5a5,#036b6b);
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}
+button#clearBtn{background:linear-gradient(180deg,#ef4444,#b91c1c)}
+
+.canvasWrap{
+  margin-top:12px;
+  background:#000;
+  padding:8px;
+  border-radius:8px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border:1px solid #111827;
+}
+
+canvas{background:#000;border:1px solid #222;display:block}
+
+.legend{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  margin-top:8px;
+  flex-wrap:wrap;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.legend .dot{
+  width:12px;height:12px;border-radius:50%;display:inline-block;margin-left:6px;vertical-align:middle;
+}
+.legend .original{background:#6ee7b7}
+.legend .reflected{background:#fca5a5}
+.legend .line{display:inline-block;width:28px;height:4px;margin-left:6px;vertical-align:middle;border-radius:3px}
+.legend .yx{background:linear-gradient(90deg,#93c5fd,#60a5fa)}
+.legend .ynegx{background:linear-gradient(90deg,#a78bfa,#7c3aed)}
+.legend .oblique{background:linear-gradient(90deg,#fbbf24,#fb923c)}
+
+footer{
+  margin-top:14px;
+  text-align

@@ -1,0 +1,61 @@
+<div class="container">
+    <h1>تطبيق الانعكاس في الإحداثيات</h1>
+    <div class="controls">
+      <label>اختر الكائن:
+        <select id="objectType">
+          <option value="point">نقطة</option>
+          <option value="segment">قطعة مستقيمة</option>
+          <option value="polygon">مضلع (متعدد الأضلاع)</option>
+        </select>
+      </label>
+
+      <div id="inputs">
+        <div class="inputBlock" id="pointInputs">
+          <label>إحداثيات النقطة:</label>
+          <input type="number" id="px" placeholder="x" />
+          <input type="number" id="py" placeholder="y" />
+        </div>
+
+        <div class="inputBlock hidden" id="segmentInputs">
+          <label>نقطة 1:</label>
+          <input type="number" id="sx1" placeholder="x1" />
+          <input type="number" id="sy1" placeholder="y1" />
+          <label>نقطة 2:</label>
+          <input type="number" id="sx2" placeholder="x2" />
+          <input type="number" id="sy2" placeholder="y2" />
+        </div>
+
+        <div class="inputBlock hidden" id="polygonInputs">
+          <label>عدد نقاط المضلع (3 - 12)</label>
+          <input type="number" id="polyCount" value="3" min="3" max="12" />
+          <button id="makePolyInputs">إنشاء الحقول</button>
+          <div id="polyPoints"></div>
+        </div>
+      </div>
+
+      <div class="lineInput">
+        <label>معادلة الخط المائل (مثل: y=2x+1 أو 2x+3y-5=0)</label>
+        <input type="text" id="lineEq" placeholder="أدخل المعادلة" />
+      </div>
+
+      <div class="buttons">
+        <button id="drawBtn">ارسم</button>
+        <button id="showReflectBtn">أظهر الانعكاس</button>
+        <button id="clearBtn">مسح</button>
+      </div>
+    </div>
+
+    <div class="canvasWrap">
+      <canvas id="board" width="820" height="620"></canvas>
+    </div>
+
+    <div class="legend">
+      <div><span class="dot original"></span> الأصل / النقاط الأصلية</div>
+      <div><span class="dot reflected"></span> الانعكاس</div>
+      <div><span class="line yx"></span> y = x</div>
+      <div><span class="line ynegx"></span> y = -x</div>
+      <div><span class="line oblique"></span> الخط المائل المدخل</div>
+    </div>
+
+    <footer>تصميم أ/ رضا الباز و مدرسة عبد الله بن سلام للتعليم الأساسي (5 - 8)</footer>
+  </div>
